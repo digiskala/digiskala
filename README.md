@@ -31,10 +31,10 @@ Practical calculators for marketplace and quick-commerce sellers — no sign-up 
 
 We are publishing small, single-purpose calculators for ecommerce sellers as open-source repositories under [github.com/digiskala](https://github.com/digiskala). Each tool documents its formula so the calculation can be checked, reused, and improved:
 
-- **[amazon-profit-calculator](https://github.com/digiskala/amazon-profit-calculator)** *(planned)* — Estimate marketplace profit, margin, and ROI from selling price, product cost, and seller fees.
-- **[acos-tacos-calculator](https://github.com/digiskala/acos-tacos-calculator)** *(planned)* — Calculate ACoS, TACoS, and ROAS from ad spend, ad-attributed sales, and total sales.
-- **[oos-lost-sales-calculator](https://github.com/digiskala/oos-lost-sales-calculator)** *(planned)* — Estimate lost GMV from out-of-stock days using selling price and average daily unit sales.
-- **[quick-commerce-fill-rate-calculator](https://github.com/digiskala/quick-commerce-fill-rate-calculator)** *(planned)* — Calculate fill rate for quick-commerce supply from units ordered and units fulfilled.
+- **[amazon-profit-calculator](https://github.com/digiskala/amazon-profit-calculator)** — Estimate marketplace profit, margin, and ROI from selling price, product cost, and seller fees.
+- **[acos-tacos-calculator](https://github.com/digiskala/acos-tacos-calculator)** — Calculate ACoS, TACoS, and ROAS from ad spend, ad-attributed sales, and total sales.
+- **[oos-lost-sales-calculator](https://github.com/digiskala/oos-lost-sales-calculator)** — Estimate lost GMV from out-of-stock days using selling price and average daily unit sales.
+- **[quick-commerce-fill-rate-calculator](https://github.com/digiskala/quick-commerce-fill-rate-calculator)** — Calculate fill rate for quick-commerce supply from units ordered and units fulfilled.
 
 ## Ecommerce metrics, defined
 
